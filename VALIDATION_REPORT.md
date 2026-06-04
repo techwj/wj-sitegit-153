@@ -1,0 +1,88 @@
+# Validation Report - water-gas-electric-safety
+
+Generated: 2026-06-04T11:36:37.229312
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Water Gas Electric Safety
+- ✓ Article word count OK: Beginner Water Gas Electric Safety: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Water Gas Electric Safety
+- ✓ Article word count OK: Beginner Water Gas Electric Safety Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Water Gas Electric Safety
+- ✓ Article word count OK: Beginner Water Gas Electric Safety in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Water Gas Electric Safety
+- ✓ Article word count OK: Common Mistakes in Beginner Water Gas Electric Safety
+- ✓ Article word count OK: Beginner Water Gas Electric Safety for Beginners
+- ✓ Article word count OK: Advanced Beginner Water Gas Electric Safety Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Water Gas Electric Safety
+- ✓ Article word count OK: Advanced Water Gas Electric Safety: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Water Gas Electric Safety
+- ✓ Article word count OK: Advanced Water Gas Electric Safety Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Water Gas Electric Safety
+- ✓ Article word count OK: Advanced Water Gas Electric Safety in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Water Gas Electric Safety
+- ✓ Article word count OK: Common Mistakes in Advanced Water Gas Electric Safety
+- ✓ Article word count OK: Advanced Water Gas Electric Safety for Beginners
+- ✓ Article word count OK: Advanced Advanced Water Gas Electric Safety Techniques
+- ✓ Article word count OK: The Ultimate Guide to Water Gas Electric Safety Tips
+- ✓ Article word count OK: Water Gas Electric Safety Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Water Gas Electric Safety Tips
+- ✓ Article word count OK: Water Gas Electric Safety Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Water Gas Electric Safety Tips
+- ✓ Article word count OK: Water Gas Electric Safety Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Water Gas Electric Safety Tips
+- ✓ Article word count OK: Common Mistakes in Water Gas Electric Safety Tips
+- ✓ Article word count OK: Water Gas Electric Safety Tips for Beginners
+- ✓ Article word count OK: Advanced Water Gas Electric Safety Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Water Gas Electric Safety History
+- ✓ Article word count OK: Water Gas Electric Safety History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Water Gas Electric Safety History
+- ✓ Article word count OK: Water Gas Electric Safety History Tips and Best Practices
+- ✓ Article word count OK: The History of Water Gas Electric Safety History
+- ✓ Article word count OK: Water Gas Electric Safety History in 2026: Current Trends
+- ✓ Article word count OK: Future of Water Gas Electric Safety History
+- ✓ Article word count OK: Common Mistakes in Water Gas Electric Safety History
+- ✓ Article word count OK: Water Gas Electric Safety History for Beginners
+- ✓ Article word count OK: Advanced Water Gas Electric Safety History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Water Gas Electric Safety
+- ✓ Article word count OK: Trending Water Gas Electric Safety: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Water Gas Electric Safety
+- ✓ Article word count OK: Trending Water Gas Electric Safety Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Water Gas Electric Safety
+- ✓ Article word count OK: Trending Water Gas Electric Safety in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Water Gas Electric Safety
+- ✓ Article word count OK: Common Mistakes in Trending Water Gas Electric Safety
+- ✓ Article word count OK: Trending Water Gas Electric Safety for Beginners
+- ✓ Article word count OK: Advanced Trending Water Gas Electric Safety Techniques
+- ✓ Article word count OK: The Ultimate Guide to Water Gas Electric Safety Tutorials
+- ✓ Article word count OK: Water Gas Electric Safety Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Water Gas Electric Safety Tutorials
+- ✓ Article word count OK: Water Gas Electric Safety Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Water Gas Electric Safety Tutorials
+- ✓ Article word count OK: Water Gas Electric Safety Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Water Gas Electric Safety Tutorials
+- ✓ Article word count OK: Common Mistakes in Water Gas Electric Safety Tutorials
+- ✓ Article word count OK: Water Gas Electric Safety Tutorials for Beginners
+- ✓ Article word count OK: Advanced Water Gas Electric Safety Tutorials Techniques
+- ✓ Ad configuration validated

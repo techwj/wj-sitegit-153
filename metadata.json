@@ -1,0 +1,59 @@
+{
+  "siteId": "water-gas-electric-safety",
+  "generatedAt": "2026-06-04T11:36:37.229564",
+  "categories": [
+    "beginner-water-gas-electric-safety",
+    "advanced-water-gas-electric-safety",
+    "tips-water-gas-electric-safety",
+    "history-water-gas-electric-safety",
+    "trending-water-gas-electric-safety",
+    "tutorials-water-gas-electric-safety"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-water-gas-electric-safety",
+      "category_name": "Beginner Water Gas Electric Safety"
+    },
+    {
+      "category_slug": "advanced-water-gas-electric-safety",
+      "category_name": "Advanced Water Gas Electric Safety"
+    },
+    {
+      "category_slug": "tips-water-gas-electric-safety",
+      "category_name": "Water Gas Electric Safety Tips"
+    },
+    {
+      "category_slug": "history-water-gas-electric-safety",
+      "category_name": "Water Gas Electric Safety History"
+    },
+    {
+      "category_slug": "trending-water-gas-electric-safety",
+      "category_name": "Trending Water Gas Electric Safety"
+    },
+    {
+      "category_slug": "tutorials-water-gas-electric-safety",
+      "category_name": "Water Gas Electric Safety Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "water-gas-electric-safety",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "family": "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "heading": "'Segoe UI'",
+      "body": "Roboto"
+    },
+    "layout": "sidebar",
+    "site_title": "Water Gas Electric Safety Central",
+    "articles_per_row": 1
+  }
+}
